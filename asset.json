@@ -1,23 +1,25 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "glazed-ceramic",
   "title": "Glazed ceramic",
   "description": "Shiny glazed ceramic for Blender and Cycles, for mugs, bowls and tiles.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/glazed-ceramic",
-  "tags": [
-    "ceramic",
-    "glaze",
-    "kitchen",
-    "modern",
-    "mug",
-    "pottery"
-  ],
+  "tags": ["ceramic", "glaze", "kitchen", "modern", "mug", "pottery"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {"name": "Black glazed ceramic", "kind": "material", "file": "Glazed ceramic.blend", "attributes": ["grime", "wear"]},
+      {"name": "Cream glazed ceramic", "kind": "material", "file": "Glazed ceramic.blend", "attributes": ["grime", "wear"]},
+      {"name": "Green glazed ceramic", "kind": "material", "file": "Glazed ceramic.blend", "attributes": ["grime", "wear"]},
+      {"name": "Navy glazed ceramic", "kind": "material", "file": "Glazed ceramic.blend", "attributes": ["grime", "wear"]},
+      {"name": "Red glazed ceramic", "kind": "material", "file": "Glazed ceramic.blend", "attributes": ["grime", "wear"]},
+      {"name": "Unglazed ceramic", "kind": "material", "file": "Glazed ceramic.blend", "attributes": ["grime", "wear"]},
+      {"name": "White glazed ceramic", "kind": "material", "file": "Glazed ceramic.blend", "attributes": ["grime", "wear"]}
+    ]
   }
 }
